@@ -1377,6 +1377,10 @@ queries:
   added: '2026-11-24'
   hit_counts:
   - 0
+- text: visual token pruning behavioral drift VLM
+  source: manual
+  added: '2026-11-30'
+  hit_counts: []
 arxiv:
   primary:
   - cs.CV
