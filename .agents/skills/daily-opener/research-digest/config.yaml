@@ -114,7 +114,6 @@ queries:
   source: manual
   added: '2026-05-23'
   hit_counts:
-  - 20
   - 0
   - 20
   - 0
@@ -172,6 +171,7 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: active perception embodied agent
@@ -180,7 +180,6 @@ queries:
   hit_counts:
   - 20
   - 20
-  - 20
   - 0
   - 20
   - 20
@@ -237,12 +236,12 @@ queries:
   - 20
   - 0
   - 0
+  - 20
   - 20
 - text: active vision eye movement control
   source: manual
   added: '2026-05-24'
   hit_counts:
-  - 20
   - 0
   - 20
   - 20
@@ -300,13 +299,13 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: hierarchical reinforcement learning options
   source: manual
   added: '2026-05-24'
   hit_counts:
-  - 20
   - 0
   - 20
   - 0
@@ -364,6 +363,7 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: task conditioned visual attention foveation
@@ -378,7 +378,6 @@ queries:
   - 20
   - 20
   - 20
-  - 20
   - 0
   - 20
   - 20
@@ -428,6 +427,7 @@ queries:
   - 0
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: information bottleneck representation learning
@@ -435,7 +435,6 @@ queries:
   added: '2026-06-02'
   hit_counts:
   - 0
-  - 0
   - 20
   - 20
   - 20
@@ -494,11 +493,11 @@ queries:
   - 0
   - 20
   - 0
+  - 20
 - text: rate-distortion neural representation
   source: manual
   added: '2026-06-02'
   hit_counts:
-  - 0
   - 20
   - 20
   - 20
@@ -556,6 +555,7 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: optimal stopping sequential decision
@@ -569,7 +569,6 @@ queries:
   - 20
   - 20
   - 20
-  - 20
   - 0
   - 20
   - 20
@@ -620,6 +619,7 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: sample complexity policy learning
@@ -640,7 +640,6 @@ queries:
   - 20
   - 20
   - 20
-  - 20
   - 0
   - 20
   - 20
@@ -684,13 +683,13 @@ queries:
   - 0
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: active sensing partial observability
   source: manual
   added: '2026-06-02'
   hit_counts:
-  - 20
   - 0
   - 20
   - 20
@@ -750,6 +749,7 @@ queries:
   - 0
   - 20
   - 0
+  - 20
 - text: sequential hypothesis testing neural
   source: manual
   added: '2026-06-02'
@@ -761,7 +761,6 @@ queries:
   - 20
   - 20
   - 20
-  - 20
   - 0
   - 0
   - 20
@@ -812,13 +811,13 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: early exit adaptive inference neural
   source: manual
   added: '2026-06-02'
   hit_counts:
-  - 0
   - 20
   - 0
   - 20
@@ -876,13 +875,13 @@ queries:
   - 20
   - 0
   - 0
+  - 20
   - 20
   - 20
 - text: V4 visual cortex shape representation
   source: manual
   added: '2026-06-28'
   hit_counts:
-  - 9
   - 9
   - 9
   - 9
@@ -942,11 +941,11 @@ queries:
   - 0
   - 11
   - 11
+  - 11
 - text: topographic map visual cortex
   source: manual
   added: '2026-06-28'
   hit_counts:
-  - 20
   - 0
   - 20
   - 20
@@ -1005,6 +1004,7 @@ queries:
   - 20
   - 0
   - 0
+  - 20
   - 20
 - text: mid-level vision shape texture
   source: manual
@@ -1018,7 +1018,6 @@ queries:
   - 20
   - 20
   - 20
-  - 20
   - 0
   - 20
   - 0
@@ -1068,13 +1067,13 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: instruction conditioned visual token robot
   source: manual
   added: '2026-07-08'
   hit_counts:
-  - 0
   - 20
   - 20
   - 20
@@ -1132,6 +1131,7 @@ queries:
   - 20
   - 20
   - 0
+  - 20
   - 20
   - 20
 - text: contact affordance structural scene robot
@@ -1148,7 +1148,6 @@ queries:
   - 17
   - 17
   - 17
-  - 17
   - 18
   - 18
   - 18
@@ -1197,12 +1196,12 @@ queries:
   - 0
   - 0
   - 0
+  - 20
   - 20
 - text: interpretable visual attention keypoint robot manipulation
   source: manual
   added: '2026-07-26'
   hit_counts:
-  - 20
   - 0
   - 20
   - 20
@@ -1262,6 +1261,7 @@ queries:
   - 0
   - 0
   - 0
+  - 20
 - text: gaze guided robot manipulation learning
   source: manual
   added: '2026-08-03'
@@ -1281,7 +1281,6 @@ queries:
   - 20
   - 20
   - 20
-  - 20
   - 0
   - 20
   - 20
@@ -1324,6 +1323,7 @@ queries:
   - 20
   - 0
   - 0
+  - 20
   - 20
   - 20
 - text: spurious correlation shortcut visual VLA policy
@@ -1352,6 +1352,7 @@ queries:
   - 0
   - 0
   - 20
+  - 20
 - text: spectral token pruning frequency domain vision
   source: manual
   added: '2026-11-01'
@@ -1368,6 +1369,7 @@ queries:
   - 0
   - 0
   - 20
+  - 20
 - text: multi-scale visual feature modulation token selection MLLM
   source: manual
   added: '2026-11-17'
@@ -1378,11 +1380,13 @@ queries:
   - 0
   - 20
   - 20
+  - 0
 - text: patch level visual representation robot manipulation
   source: manual
   added: '2026-11-24'
   hit_counts:
   - 0
+  - 20
   - 20
   - 20
 - text: visual token pruning behavioral drift VLM
@@ -1391,14 +1395,17 @@ queries:
   hit_counts:
   - 20
   - 0
+  - 20
 - text: algorithm search token selection VLM criterion
   source: manual
   added: '2026-12-10'
-  hit_counts: []
+  hit_counts:
+  - 20
 - text: state conditioned visual token VLA proprioception
   source: manual
   added: '2026-12-10'
-  hit_counts: []
+  hit_counts:
+  - 0
 arxiv:
   primary:
   - cs.CV
